@@ -6,4 +6,6 @@ validation:
   boolean: ':attribute फ़ील्ड सही या गलत होनी चाहिए।'
   distinct: ':attribute फ़ील्ड में डुप्लिकेट मान है।'
   exists: 'चयनित :attribute अमान्य है।'
+  file_too_large: ':attribute बहुत बड़ी है।'
+  file_upload_failed: ':attribute अपलोड करने में विफल रहा।'
   filled: ':attribute फ़ील्ड का एक मान होना चाहिए।'
